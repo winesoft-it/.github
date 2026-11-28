@@ -22,6 +22,16 @@
 
 ## Products
 
+### VideoFly — 요청 시점 비디오 최적화 `New`
+
+M2 Live 의 요청 시점 처리 방식을 비디오로 넓힌 제품입니다.
+
+- 실시간 트랜스코딩 (1080p·720p·480p·360p 프리셋, 구간 자르기, 장면 캡처)
+- 비용을 따져 AV1·VP9 등 코덱과 포맷을 고르는 전송
+- 서비스 상태 모니터링, AI 클립 미리보기
+
+[videofly.co.kr](https://www.videofly.co.kr/) · [소개](https://www.m2live.io/videofly) · [개발자 문서](https://doc.m2live.io/video.html)
+
 ### STON Edge Server — 콘텐츠 전송 엔진
 
 CDN 사업자를 위한 고성능 캐싱·프록시 엔진입니다. 국내 로컬 CDN 사업자 다수가 코어 엔진으로 쓰고 있습니다.
@@ -43,16 +53,6 @@ CDN 사업자를 위한 고성능 캐싱·프록시 엔진입니다. 국내 로�
 | **M2 Live Hybrid** | Enterprise 를 기본으로, 피크 트래픽 구간에 Cloud 전송 경로를 함께 사용 |
 
 [m2live.io](https://www.m2live.io/product) · [개발자 문서](https://doc.m2live.io/get-started.html)
-
-### VideoFly — 요청 시점 비디오 최적화 `New`
-
-M2 Live 의 요청 시점 처리 방식을 비디오로 넓힌 제품입니다.
-
-- 실시간 트랜스코딩 (1080p·720p·480p·360p 프리셋, 구간 자르기, 장면 캡처)
-- 비용을 따져 AV1·VP9 등 코덱과 포맷을 고르는 전송
-- 서비스 상태 모니터링, AI 클립 미리보기
-
-[videofly.co.kr](https://www.videofly.co.kr/) · [소개](https://www.m2live.io/videofly) · [개발자 문서](https://doc.m2live.io/video.html)
 
 ---
 
