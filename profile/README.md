@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- TODO: 로고 이미지. .github 저장소에 profile/assets/logo.png 로 올리고 아래 주석을 풉니다. -->
-<!-- <img src="./assets/logo.png" alt="WineSOFT" width="160" /> -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png" />
+  <img src="./assets/logo.png" alt="WineSOFT" width="183" />
+</picture>
 
 # WineSOFT
 
@@ -27,7 +29,7 @@ CDN 사업자를 위한 고성능 캐싱·프록시 엔진입니다. 국내 로�
 - AWS·Azure·GCP·KT·NCP·VMware·Docker 등 클라우드·가상화 환경에서 구동
 - 웹 관리 화면과 API 제공
 
-[소개](https://www.winesoft.co.kr/winesoft-ston-intro.html) · [매뉴얼](https://ston.readthedocs.io/ko/latest/)
+[소개](https://www.winesoft.co.kr/winesoft-ston-intro.html)
 
 ### M2 Live — Page Experience 플랫폼
 
@@ -39,7 +41,7 @@ CDN 사업자를 위한 고성능 캐싱·프록시 엔진입니다. 국내 로�
 | **M2 Live Enterprise** | 고객 인프라에 직접 구축. 보안망·폐쇄망·전용 환경 지원 |
 | **M2 Live Hybrid** | Enterprise 를 기본으로, 피크 트래픽 구간에 Cloud 전송 경로를 함께 사용 |
 
-[m2live.io](https://www.m2live.io/product) · [M2 매뉴얼](https://m2-kr.readthedocs.io/ko/latest/) · [개발자 문서](https://doc.m2live.io/get-started.html)
+[m2live.io](https://www.m2live.io/product) · [개발자 문서](https://doc.m2live.io/get-started.html)
 
 ### VideoFly — 요청 시점 비디오 최적화 `New`
 
@@ -63,5 +65,4 @@ M2 Live 의 요청 시점 처리 방식을 비디오로 넓힌 제품입니다.
 ## Contact
 
 - 도입 문의: [m2live.io/contact](https://www.m2live.io/contact)
-- 채용: [Wanted](https://www.wanted.co.kr/wd/159346)
 - 웹사이트: [winesoft.co.kr](https://www.winesoft.co.kr/)
