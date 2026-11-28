@@ -14,6 +14,7 @@
 
 [![Website](https://img.shields.io/badge/Website-winesoft.co.kr-8B1E3F?style=flat-square)](https://www.winesoft.co.kr/)
 [![M2 Live](https://img.shields.io/badge/M2_Live-m2live.io-1F6FEB?style=flat-square)](https://www.m2live.io/)
+[![VideoFly](https://img.shields.io/badge/VideoFly-videofly.co.kr-E8590C?style=flat-square)](https://www.videofly.co.kr/)
 
 </div>
 
@@ -51,7 +52,7 @@ M2 Live 의 요청 시점 처리 방식을 비디오로 넓힌 제품입니다.
 - 비용을 따져 AV1·VP9 등 코덱과 포맷을 고르는 전송
 - 서비스 상태 모니터링, AI 클립 미리보기
 
-[소개](https://www.m2live.io/videofly) · [개발자 문서](https://doc.m2live.io/video.html)
+[videofly.co.kr](https://www.videofly.co.kr/) · [소개](https://www.m2live.io/videofly) · [개발자 문서](https://doc.m2live.io/video.html)
 
 ---
 
