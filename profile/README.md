@@ -53,13 +53,6 @@ M2 Live 의 요청 시점 처리 방식을 비디오로 넓힌 제품입니다.
 
 [소개](https://www.m2live.io/videofly) · [개발자 문서](https://doc.m2live.io/video.html)
 
-### 준비 중인 제품
-
-| 제품 | 상태 | 설명 |
-|---|---|---|
-| **M2 PageGEO** | Beta | AI 검색이 브랜드 정보를 정확히 읽도록 페이지 구조를 정리 |
-| **M2 PageBot** | 개발 중 | 봇 트래픽과 자동화 요청을 운영 정책에 맞춰 분류·제어 |
-
 ---
 
 ## Contact
