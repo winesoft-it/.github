@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png" />
-  <img src="./assets/logo.png" alt="WineSOFT" width="420" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/winesoft-it/.github/main/profile/assets/logo-dark.png" />
+  <img src="https://raw.githubusercontent.com/winesoft-it/.github/main/profile/assets/logo.png" alt="WineSOFT" width="420" />
 </picture>
 
 <br/><br/>
